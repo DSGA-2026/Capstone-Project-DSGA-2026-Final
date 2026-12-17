@@ -1,4 +1,4 @@
-# 🌾 PadiSense
+# ESTIMASI HASIL PANEN DAN REKOMENDASI WAKTU TANAM PADI
 
 **Rice Production Estimation & Planting Time Recommendation System**
 
