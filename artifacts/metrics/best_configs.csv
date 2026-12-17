@@ -1,0 +1,9 @@
+﻿split,window,sampling,model,scenario,params,cv_mae,cv_rmse,cv_r2
+Random,Expanding,Original,Gradient Boosting,S4,"{'learning_rate': 0.1, 'max_depth': 2}",171232.38757559512,308751.3835197779,0.9018169179499516
+Random,Expanding,SMOTER,Extra Trees,S4,"{'max_depth': None, 'min_samples_leaf': 1}",159977.49401388885,308109.9048386493,0.8903590129251763
+Random,Sliding,Original,Extra Trees,S4,"{'max_depth': None, 'min_samples_leaf': 1}",210225.97564147302,376012.5192199737,0.841073740362632
+Random,Sliding,SMOTER,Extra Trees,S4,"{'max_depth': None, 'min_samples_leaf': 1}",210457.99155726033,375644.1745664755,0.8410292303775921
+Temporal,Expanding,Original,ElasticNet,S2,"{'alpha': 0.001, 'l1_ratio': 0.8}",122991.90698819977,166112.43779930045,0.9764926355787129
+Temporal,Expanding,SMOTER,ElasticNet,S2,"{'alpha': 0.001, 'l1_ratio': 0.8}",121441.52297896543,161550.58486000294,0.9775854661582788
+Temporal,Sliding,Original,ElasticNet,S2,"{'alpha': 0.001, 'l1_ratio': 0.2}",96996.417944973,134698.38430047486,0.9840915887142598
+Temporal,Sliding,SMOTER,ElasticNet,S2,"{'alpha': 0.001, 'l1_ratio': 0.8}",99800.07395166057,138444.6133576069,0.9832558915228946
