@@ -13,7 +13,7 @@
 
 ## 📖 Project Overview
 
-PadiSense merupakan aplikasi berbasis *machine learning* dan *rule-based decision support system* yang dikembangkan untuk mendukung estimasi produksi padi serta rekomendasi waktu tanam berdasarkan kondisi iklim di Pulau Sumatera.
+PadiSumatra merupakan aplikasi berbasis *machine learning* dan *rule-based decision support system* yang dikembangkan untuk mendukung estimasi produksi padi serta rekomendasi waktu tanam berdasarkan kondisi iklim di Pulau Sumatera.
 
 Proyek ini mengintegrasikan analisis data historis produksi padi, pemodelan regresi, dan evaluasi kesesuaian iklim untuk menyediakan informasi pendukung perencanaan kegiatan pertanian berbasis data.
 
